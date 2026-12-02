@@ -1,0 +1,2 @@
+Checked 23 coefficient orbits covering 31465 monomials, 45 interpolation grid points, 225 exact positive-semidefinite matrices, and 816 positive pivots.
+All five constant-term blocks are positive definite. The overlap inversion holds separately on each of the 28 abstract Gram entries.

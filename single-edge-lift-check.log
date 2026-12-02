@@ -1,0 +1,10 @@
+Checked 31465 monomial representatives on eight labels, 23 coefficient types, and all orbit counts against direct enumeration at nine vertices.
+k=4 threshold=21 rational Gram matrices=3 positive leading minors=213 strict lower witnesses=16
+k=5 threshold=29 rational Gram matrices=4 positive leading minors=284 strict lower witnesses=23
+k=6 threshold=37 rational Gram matrices=5 positive leading minors=355 strict lower witnesses=30
+k=7 threshold=45 rational Gram matrices=6 positive leading minors=426 strict lower witnesses=37
+k=8 threshold=54 rational Gram matrices=7 positive leading minors=497 strict lower witnesses=45
+k=9 threshold=62 rational Gram matrices=8 positive leading minors=568 strict lower witnesses=52
+k=10 threshold=70 rational Gram matrices=9 positive leading minors=639 strict lower witnesses=59
+k=11 threshold=78 rational Gram matrices=10 positive leading minors=710 strict lower witnesses=66
+k=12 threshold=86 rational Gram matrices=11 positive leading minors=781 strict lower witnesses=73

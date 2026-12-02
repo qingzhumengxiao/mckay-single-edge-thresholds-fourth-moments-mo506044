@@ -1,0 +1,33 @@
+name: Check sharp single-edge thresholds
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check three exact certificates
+        run: |
+          set -euo pipefail
+          python3 verify_triple_threshold.py
+          python3 verify_single_edge_lift.py
+          python3 verify_linear_wedge.py
+  independent:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check by polarization and orbit-count interpolation
+        run: |
+          set -euo pipefail
+          python3 -m venv /tmp/proof-env
+          /tmp/proof-env/bin/pip install sympy==1.14.0
+          /tmp/proof-env/bin/python audit_thresholds.py
